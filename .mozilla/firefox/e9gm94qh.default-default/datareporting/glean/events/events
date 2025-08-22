@@ -1,0 +1,3 @@
+{"timestamp":90526024,"category":"webcompatreporting","name":"reason_dropdown","extra":{"setting":"required","glean_timestamp":"1753931738045"}}
+{"timestamp":90527122,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1753931739142"}}
+{"timestamp":90555990,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1753931768010"}}

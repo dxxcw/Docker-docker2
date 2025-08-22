@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="firefox.desktop" score="12612.5" last-seen="1753942247"/>
+    <application id="gnome-control-center.desktop" score="1.5" last-seen="1753237018"/>
+    <application id="org.gnome.Terminal.desktop" score="24035.75" last-seen="1753931737"/>
+    <application id="org.gnome.tweaks.desktop" score="17.5" last-seen="1753236970"/>
+    <application id="org.gnome.gedit.desktop" score="0" last-seen="1753236370"/>
+  </context>
+</application-state>

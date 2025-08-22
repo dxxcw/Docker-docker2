@@ -1,0 +1,205 @@
+# 이 viminfo 파일은 빔이 만든 것입니다 Vim 8.2.
+# 조심만 한다면 고칠 수도 있습니다!
+
+# Viminfo version
+|1,4
+
+# 이 파일이 저장되었을 때의 'encoding'의 값
+*encoding=utf-8
+
+
+# hlsearch on (H) or off (h):
+~H
+# 명령 행 히스토리 (새것부터 오래된 것 순):
+:wq!
+|2,0,1754010946,,"wq!"
+:q!
+|2,0,1753236310,,"q!"
+
+# 찾을 문자열 히스토리 (새것부터 오래된 것 순):
+
+# 표현 히스토리 (새것부터 오래된 것 순):
+
+# 입력 행 히스토리 (새것부터 오래된 것 순):
+
+# 디버그 행 히스토리 (새것부터 오래된 것 순):
+
+# 레지스터:
+
+# 파일 마크:
+'0  31  22  ~/.bashrc
+|4,48,31,22,1754010946,"~/.bashrc"
+'1  3  55  ~/.vimrc
+|4,49,3,55,1754010922,"~/.vimrc"
+'2  34  0  ~/docker/06_registry-ui/docker-compose.yaml
+|4,50,34,0,1753931709,"~/docker/06_registry-ui/docker-compose.yaml"
+'3  17  11  ~/bin/ipconfig.sh
+|4,51,17,11,1753236310,"~/bin/ipconfig.sh"
+'4  13  6  ~/bin/inpconfig.sh
+|4,52,13,6,1753234274,"~/bin/inpconfig.sh"
+
+# 점프목록 (새것이 먼저):
+-'  31  22  ~/.bashrc
+|4,39,31,22,1754010946,"~/.bashrc"
+-'  1  0  ~/.bashrc
+|4,39,1,0,1754010940,"~/.bashrc"
+-'  3  55  ~/.vimrc
+|4,39,3,55,1754010922,"~/.vimrc"
+-'  3  55  ~/.vimrc
+|4,39,3,55,1754010922,"~/.vimrc"
+-'  1  0  ~/.vimrc
+|4,39,1,0,1754010916,"~/.vimrc"
+-'  1  0  ~/.vimrc
+|4,39,1,0,1754010916,"~/.vimrc"
+-'  34  0  ~/docker/06_registry-ui/docker-compose.yaml
+|4,39,34,0,1753931709,"~/docker/06_registry-ui/docker-compose.yaml"
+-'  34  0  ~/docker/06_registry-ui/docker-compose.yaml
+|4,39,34,0,1753931709,"~/docker/06_registry-ui/docker-compose.yaml"
+-'  34  0  ~/docker/06_registry-ui/docker-compose.yaml
+|4,39,34,0,1753931709,"~/docker/06_registry-ui/docker-compose.yaml"
+-'  34  0  ~/docker/06_registry-ui/docker-compose.yaml
+|4,39,34,0,1753931709,"~/docker/06_registry-ui/docker-compose.yaml"
+-'  1  0  ~/docker/06_registry-ui/docker-compose.yaml
+|4,39,1,0,1753931696,"~/docker/06_registry-ui/docker-compose.yaml"
+-'  1  0  ~/docker/06_registry-ui/docker-compose.yaml
+|4,39,1,0,1753931696,"~/docker/06_registry-ui/docker-compose.yaml"
+-'  1  0  ~/docker/06_registry-ui/docker-compose.yaml
+|4,39,1,0,1753931696,"~/docker/06_registry-ui/docker-compose.yaml"
+-'  1  0  ~/docker/06_registry-ui/docker-compose.yaml
+|4,39,1,0,1753931696,"~/docker/06_registry-ui/docker-compose.yaml"
+-'  17  11  ~/bin/ipconfig.sh
+|4,39,17,11,1753236310,"~/bin/ipconfig.sh"
+-'  17  11  ~/bin/ipconfig.sh
+|4,39,17,11,1753236310,"~/bin/ipconfig.sh"
+-'  17  11  ~/bin/ipconfig.sh
+|4,39,17,11,1753236310,"~/bin/ipconfig.sh"
+-'  17  11  ~/bin/ipconfig.sh
+|4,39,17,11,1753236310,"~/bin/ipconfig.sh"
+-'  17  11  ~/bin/ipconfig.sh
+|4,39,17,11,1753236310,"~/bin/ipconfig.sh"
+-'  17  11  ~/bin/ipconfig.sh
+|4,39,17,11,1753236310,"~/bin/ipconfig.sh"
+-'  17  11  ~/bin/ipconfig.sh
+|4,39,17,11,1753236310,"~/bin/ipconfig.sh"
+-'  17  11  ~/bin/ipconfig.sh
+|4,39,17,11,1753236310,"~/bin/ipconfig.sh"
+-'  1  0  ~/bin/ipconfig.sh
+|4,39,1,0,1753236275,"~/bin/ipconfig.sh"
+-'  1  0  ~/bin/ipconfig.sh
+|4,39,1,0,1753236275,"~/bin/ipconfig.sh"
+-'  1  0  ~/bin/ipconfig.sh
+|4,39,1,0,1753236275,"~/bin/ipconfig.sh"
+-'  1  0  ~/bin/ipconfig.sh
+|4,39,1,0,1753236275,"~/bin/ipconfig.sh"
+-'  1  0  ~/bin/ipconfig.sh
+|4,39,1,0,1753236275,"~/bin/ipconfig.sh"
+-'  1  0  ~/bin/ipconfig.sh
+|4,39,1,0,1753236275,"~/bin/ipconfig.sh"
+-'  1  0  ~/bin/ipconfig.sh
+|4,39,1,0,1753236275,"~/bin/ipconfig.sh"
+-'  1  0  ~/bin/ipconfig.sh
+|4,39,1,0,1753236275,"~/bin/ipconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  13  6  ~/bin/inpconfig.sh
+|4,39,13,6,1753234274,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+-'  1  100  ~/bin/inpconfig.sh
+|4,39,1,100,1753234230,"~/bin/inpconfig.sh"
+
+# 파일내의 마크 히스토리 (새것부터 오래된 순):
+
+> ~/.bashrc
+	*	1754010945	0
+	"	31	22
+	^	31	23
+	.	31	22
+	+	31	22
+
+> ~/.vimrc
+	*	1754010921	0
+	"	3	55
+	^	3	56
+	.	3	55
+	+	3	55
+
+> ~/docker/06_registry-ui/docker-compose.yaml
+	*	1753931707	0
+	"	34	0
+	^	34	0
+	.	33	35
+	+	33	35
+
+> ~/bin/ipconfig.sh
+	*	1753236308	0
+	"	17	11
+	^	17	12
+	.	17	11
+	+	21	3
+	+	17	11
+
+> ~/bin/inpconfig.sh
+	*	1753234272	0
+	"	13	6
+	^	11	7
+	.	11	6
+	+	1	11
+	+	16	4
+	+	11	6
